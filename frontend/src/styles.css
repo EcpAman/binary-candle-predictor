@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #071014;
+  color: #edf7f3;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.candle-shadow {
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.28);
+}

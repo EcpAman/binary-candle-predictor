@@ -1,0 +1,10 @@
+backend/.venv/
+backend/models/*.joblib
+**/__pycache__/
+backend/.pytest_cache/
+backend/data/*.csv
+frontend/node_modules/
+frontend/dist/
+.env
+*.pyc
+*.log
